@@ -109,7 +109,6 @@
         "uuidv7": true,
         "body": {
           "eventName": "purchase",
-          "schemaVersion": 1,
           "subject": {
             "accountId": "u"
           },
@@ -237,7 +236,7 @@
     "invariants": {
       "eventId": "^[0-9a-f]{8}-[0-9a-f]{4}-7[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$",
       "purpose": "PURPOSE_ANALYTICS",
-      "schemaVersion": 1
+      "schemaVersion": null
     },
     "bucket": [
       {
