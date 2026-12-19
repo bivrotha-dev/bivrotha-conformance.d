@@ -111,7 +111,6 @@
           "eventName": "purchase",
           "schemaVersion": 1,
           "subject": {
-            "propertyIdScoped": "u",
             "accountId": "u"
           },
           "attributes": {
