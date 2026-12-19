@@ -1,6 +1,6 @@
 {
   "predictionScores": {
-    "note": "Bulk prediction scores (PF-95), server SDKs. scores(name, subjects) POSTs /v1/predictions/scores/lookup {name, subjects} and returns the edge's JSON unchanged: one entry per subject in request order, each `scored` or `not_scored` with a `reason`, plus `band` and `percentile`. An empty name, no subjects or more than 1000 subjects is an error before any request. An unknown model answers 404 model_not_found, which the SDK's typed error carries. Each case: `call` -> exactly one `request` answered with `status` and `response`, `result` == response; or `error: true` and no request; or `error` {status, code} with the request made.",
+    "note": "Bulk prediction scores (PF-95), server SDKs. scores(name, subjects) POSTs /v1/predictions/scores/lookup {name, subjects} and returns the edge's JSON unchanged: one entry per subject in request order, each `scored` or `not_scored` with a `reason`, plus `band` and `percentile`. An empty name, no subjects or more than 100 subjects is an error before any request. An unknown model answers 404 model_not_found, which the SDK's typed error carries. Each case: `call` -> exactly one `request` answered with `status` and `response`, `result` == response; or `error: true` and no request; or `error` {status, code} with the request made.",
     "cases": [
       {
         "name": "scores sends the model and the subjects and returns the entries in order",
