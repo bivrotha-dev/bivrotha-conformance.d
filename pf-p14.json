@@ -319,7 +319,7 @@
             "not_interested": [
               "commerce.fashion",
               "private/brand/nike",
-              "fashion/shoes"
+              "commerce/fashion"
             ]
           }
         },
@@ -331,7 +331,7 @@
               "not_interested": [
                 "commerce.fashion",
                 "private/brand/nike",
-                "fashion/shoes"
+                "commerce/fashion"
               ]
             }
           }
@@ -344,8 +344,8 @@
             {
               "code": "unknown_interest_node",
               "key": "not_interested",
-              "value": "fashion/shoes",
-              "suggestion": "fashion.shoes"
+              "value": "commerce/fashion",
+              "suggestion": "commerce.fashion"
             }
           ]
         },
@@ -355,8 +355,8 @@
             {
               "code": "unknown_interest_node",
               "key": "not_interested",
-              "value": "fashion/shoes",
-              "suggestion": "fashion.shoes"
+              "value": "commerce/fashion",
+              "suggestion": "commerce.fashion"
             }
           ]
         },
