@@ -1,0 +1,72 @@
+{
+  "recommend": {
+    "cases": [
+      {
+        "name": "complements sends the strategy, the anchor and the weights",
+        "call": {
+          "op": "recommend",
+          "body": {
+            "subject": "anon-1",
+            "slot": "pdp",
+            "strategy": "complements",
+            "itemId": "T1",
+            "limit": 4,
+            "rules": {
+              "complements": {
+                "weights": {
+                  "price": 0.3
+                }
+              }
+            }
+          }
+        },
+        "request": {
+          "method": "POST",
+          "path": "/v1/recommend",
+          "body": {
+            "subject": "anon-1",
+            "slot": "pdp",
+            "strategy": "complements",
+            "itemId": "T1",
+            "limit": 4,
+            "rules": {
+              "complements": {
+                "weights": {
+                  "price": 0.3
+                }
+              }
+            }
+          }
+        },
+        "response": {
+          "recId": "rec_5",
+          "slot": "pdp",
+          "catalog": "shop",
+          "strategy": "complements",
+          "requestedStrategy": "complements",
+          "personalized": false,
+          "items": [
+            {
+              "id": "B1",
+              "score": 0.9
+            }
+          ]
+        },
+        "result": {
+          "recId": "rec_5",
+          "slot": "pdp",
+          "catalog": "shop",
+          "strategy": "complements",
+          "requestedStrategy": "complements",
+          "personalized": false,
+          "items": [
+            {
+              "id": "B1",
+              "score": 0.9
+            }
+          ]
+        }
+      }
+    ]
+  }
+}
