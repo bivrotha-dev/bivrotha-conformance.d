@@ -13,7 +13,6 @@
         "uuidv7": true,
         "body": {
           "eventName": "Order Completed",
-          "schemaVersion": 1,
           "subject": { "accountId": "u" },
           "attributes": {},
           "purposes": ["PURPOSE_ANALYTICS"]
