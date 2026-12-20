@@ -36,7 +36,7 @@
           ],
           "explainValues": [
             {
-              "dimension": "utm source",
+              "dimension": "context.utm_source",
               "value": "tiktok",
               "neighbourShare": 0.62
             }
@@ -54,7 +54,7 @@
           ],
           "explainValues": [
             {
-              "dimension": "utm source",
+              "dimension": "context.utm_source",
               "value": "tiktok",
               "neighbourShare": 0.62
             }
