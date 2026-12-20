@@ -59,15 +59,15 @@
   "aiPurposeNames": {
     "note": "MK-91. The two AI purposes are accepted in short, long and alias spelling by every SDK; each is its own purpose, and no other purpose's name or scope stands for it. `canonical` is the short name an SDK sends, null when the spelling is not a purpose.",
     "cases": [
-      { "input": "ai_assist", "canonical": "ai_assist" },
-      { "input": "PURPOSE_AI_ASSIST", "canonical": "ai_assist" },
-      { "input": " AI ", "canonical": "ai_assist" },
-      { "input": "ai_improvement", "canonical": "ai_improvement" },
-      { "input": "PURPOSE_AI_IMPROVEMENT", "canonical": "ai_improvement" },
-      { "input": "AI-Training", "canonical": "ai_improvement" },
-      { "input": "ai_training", "canonical": "ai_improvement" },
-      { "input": "artificial_intelligence", "canonical": null },
-      { "input": "personalization", "canonical": "personalization" }
+      { "name": "ai_assist short name", "input": "ai_assist", "canonical": "ai_assist" },
+      { "name": "ai_assist long name", "input": "PURPOSE_AI_ASSIST", "canonical": "ai_assist" },
+      { "name": "ai_assist alias, trimmed and case-folded", "input": " AI ", "canonical": "ai_assist" },
+      { "name": "ai_improvement short name", "input": "ai_improvement", "canonical": "ai_improvement" },
+      { "name": "ai_improvement long name", "input": "PURPOSE_AI_IMPROVEMENT", "canonical": "ai_improvement" },
+      { "name": "ai_improvement alias AI-Training", "input": "AI-Training", "canonical": "ai_improvement" },
+      { "name": "ai_improvement alias ai_training", "input": "ai_training", "canonical": "ai_improvement" },
+      { "name": "an unknown spelling is not a purpose", "input": "artificial_intelligence", "canonical": null },
+      { "name": "personalization is unchanged", "input": "personalization", "canonical": "personalization" }
     ]
   }
 }
