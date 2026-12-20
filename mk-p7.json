@@ -1,6 +1,6 @@
 {
   "parameterisedAudiences": {
-    "note": "MK-9. A server SDK reads a parameterised audience's membership for one group: `where.group` becomes the `group` query parameter, and the answer's `group` comes back on the result. Without a group the call makes the same request as before (the edge answers 400 group_required for a parameterised audience). Run by the SDK's own tests (node).",
+    "note": "MK-9. A server SDK reads a parameterised audience's membership for one group: `where.group` becomes the `group` query parameter, and the answer's `group` comes back on the result. Without a group the call makes the same request as before (the edge answers 422 group_required for a parameterised audience). Run by the SDK's own tests (node).",
     "sdks": ["node"],
     "cases": [
       {

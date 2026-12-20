@@ -203,7 +203,8 @@
           "traits",
           "members",
           "addMembers",
-          "removeMembers"
+          "removeMembers",
+          "parent"
         ],
         "required": [],
         "extra": [
