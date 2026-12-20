@@ -6,7 +6,19 @@
         "name": "a raised epoch sends the exposure again",
         "sdks": [
           "js",
-          "node"
+          "node",
+          "react-native",
+          "swift",
+          "kotlin",
+          "flutter",
+          "unity",
+          "py",
+          "go",
+          "ruby",
+          "php",
+          "java",
+          "dotnet",
+          "rust"
         ],
         "steps": [
           {
@@ -29,7 +41,19 @@
         "name": "the same epoch sends it once",
         "sdks": [
           "js",
-          "node"
+          "node",
+          "react-native",
+          "swift",
+          "kotlin",
+          "flutter",
+          "unity",
+          "py",
+          "go",
+          "ruby",
+          "php",
+          "java",
+          "dotnet",
+          "rust"
         ],
         "steps": [
           {
