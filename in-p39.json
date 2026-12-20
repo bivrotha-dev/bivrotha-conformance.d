@@ -54,5 +54,78 @@
         "throws": "TypeError"
       }
     ]
+  },
+  "signedEnvelope": {
+    "note": "The body sendEnvelopes (IN-Q11) signs for one envelope: attribution_id is sent as given, and the deprecated network_id is passed through unchanged for a sender that still uses it; no field is invented. Run by the Node SDK's own tests.",
+    "sdks": [
+      "node"
+    ],
+    "cases": [
+      {
+        "name": "an attribution id",
+        "envelope": {
+          "id": "e1",
+          "type": "acme.link.clicked",
+          "occurred_at": "2026-12-20T10:00:00Z",
+          "person": {
+            "id": "acc_1"
+          },
+          "attribution_id": "ref_1"
+        },
+        "body": {
+          "id": "e1",
+          "type": "acme.link.clicked",
+          "occurred_at": "2026-12-20T10:00:00Z",
+          "person": {
+            "id": "acc_1"
+          },
+          "attribution_id": "ref_1"
+        }
+      },
+      {
+        "name": "the deprecated network_id alias is passed through",
+        "envelope": {
+          "id": "e2",
+          "type": "acme.link.clicked",
+          "occurred_at": "2026-12-20T10:00:00Z",
+          "person": {
+            "id": "acc_1"
+          },
+          "network_id": "ref_1"
+        },
+        "body": {
+          "id": "e2",
+          "type": "acme.link.clicked",
+          "occurred_at": "2026-12-20T10:00:00Z",
+          "person": {
+            "id": "acc_1"
+          },
+          "network_id": "ref_1"
+        }
+      },
+      {
+        "name": "a context fact has no person",
+        "envelope": {
+          "id": "e3",
+          "type": "acme.campaign.cost",
+          "occurred_at": "2026-12-20T10:00:00Z",
+          "data": {
+            "campaign": "spring",
+            "amount": 10,
+            "currency": "EUR"
+          }
+        },
+        "body": {
+          "id": "e3",
+          "type": "acme.campaign.cost",
+          "occurred_at": "2026-12-20T10:00:00Z",
+          "data": {
+            "campaign": "spring",
+            "amount": 10,
+            "currency": "EUR"
+          }
+        }
+      }
+    ]
   }
 }
