@@ -1,7 +1,7 @@
 {
   "signedEnvelopeBatch": {
-    "note": "Sending signed envelopes to a connector source (IN-41). `envelopes` is how many are sent (one is posted as an object, more as an array); `status` and `answer` are what the connector replies; `returns` is the per-envelope result list the call hands back, in request order, and `error` the error code when the call throws. Server SDKs that ship a signed-envelope sender run these (node today; the other server SDKs are filled by INT-W50).",
-    "sdks": ["node"],
+    "note": "Sending signed envelopes to a connector source (IN-41). `envelopes` is how many are sent (one is posted as an object, more as an array); `status` and `answer` are what the connector replies; `returns` is the per-envelope result list the call hands back, in request order, and `error` the error code when the call throws. Server SDKs that ship a signed-envelope sender run these (node, go and py; the other server SDKs have no webhook signing helper to build on yet).",
+    "sdks": ["node", "go", "py"],
     "cases": [
       {
         "name": "a batch returns one result per envelope in request order",
