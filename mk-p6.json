@@ -14,7 +14,7 @@
         },
         "response": {
           "groupId": "store-9",
-          "subjectId": "u1",
+          "subject": "u1",
           "known": true,
           "access": {
             "allowed": true
@@ -44,13 +44,13 @@
         },
         "response": {
           "groupId": "store-9",
-          "subjects": [
+          "results": [
             {
-              "subjectId": "u1",
+              "subject": "u1",
               "known": true
             },
             {
-              "subjectId": "u2",
+              "subject": "u2",
               "known": false
             }
           ]
