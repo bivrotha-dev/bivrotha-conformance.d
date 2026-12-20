@@ -6,18 +6,13 @@
         "call": { "op": "groupBenchmarks", "group": "store-9", "name": "sell_through" },
         "request": { "method": "GET", "path": "/v1/groups/store-9/benchmarks?name=sell_through" },
         "response": {
-          "groupId": "store-9",
-          "benchmarks": [
-            {
-              "name": "sell_through",
-              "metric": "sell_through_90d",
-              "status": "ok",
-              "cohort": { "platform": "a" },
-              "groups": 25,
-              "quartiles": { "p25": 0.31, "p50": 0.44, "p75": 0.58 },
-              "own": { "value": 0.52, "percentile": 68 }
-            }
-          ]
+          "name": "sell_through",
+          "metric": "sell_through_90d",
+          "status": "ok",
+          "cohort": { "platform": "a" },
+          "groups": 25,
+          "quartiles": { "p25": 0.31, "p50": 0.44, "p75": 0.58 },
+          "own": { "value": 0.52, "percentile": 68 }
         }
       },
       {
