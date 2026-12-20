@@ -1,0 +1,230 @@
+{
+  "management": {
+    "cases": [
+      {
+        "name": "interest settings get answers every default and the formula",
+        "call": {
+          "op": "interests.settings.get"
+        },
+        "exchanges": [
+          {
+            "request": {
+              "method": "GET",
+              "path": "/api/v1/interests/settings"
+            },
+            "status": 200,
+            "response": {
+              "eventWeights": {
+                "item_viewed": 1,
+                "item_saved": 3,
+                "offer_made": 5,
+                "purchase": 8
+              },
+              "defaultEventWeight": 1,
+              "halfLifeDays": {
+                "brand": 120,
+                "category": 60
+              },
+              "defaultPrivateHalfLifeDays": 90,
+              "purchaseEvents": [
+                "purchase"
+              ],
+              "afterPurchase": [
+                {
+                  "node": "private/category/coats",
+                  "mode": "satisfied",
+                  "days": 30
+                }
+              ],
+              "defaultAfterPurchase": "boost",
+              "interestAttributes": [
+                {
+                  "attribute": "category"
+                },
+                {
+                  "attribute": "brand"
+                }
+              ],
+              "interestAttributesInherited": true,
+              "defaults": {
+                "baseWeight": 0.75,
+                "eventWeight": 1,
+                "privateHalfLifeDays": 90,
+                "scoreCap": 1,
+                "pruneBelow": 0.0001
+              },
+              "formula": "score(node) = min(1, sum over events of w x 0.5^(age_days / halfLifeDays)); w = base x eventWeight(event) x mappingWeight x attributeWeight; base = 0.75 x (0.5 + 0.5 x source reputation); entries under 0.0001 are dropped",
+              "updatedAt": "2026-12-19T08:00:00Z"
+            }
+          }
+        ],
+        "result": {
+          "eventWeights": {
+            "item_viewed": 1,
+            "item_saved": 3,
+            "offer_made": 5,
+            "purchase": 8
+          },
+          "defaultEventWeight": 1,
+          "halfLifeDays": {
+            "brand": 120,
+            "category": 60
+          },
+          "defaultPrivateHalfLifeDays": 90,
+          "purchaseEvents": [
+            "purchase"
+          ],
+          "afterPurchase": [
+            {
+              "node": "private/category/coats",
+              "mode": "satisfied",
+              "days": 30
+            }
+          ],
+          "defaultAfterPurchase": "boost",
+          "interestAttributes": [
+            {
+              "attribute": "category"
+            },
+            {
+              "attribute": "brand"
+            }
+          ],
+          "interestAttributesInherited": true,
+          "defaults": {
+            "baseWeight": 0.75,
+            "eventWeight": 1,
+            "privateHalfLifeDays": 90,
+            "scoreCap": 1,
+            "pruneBelow": 0.0001
+          },
+          "formula": "score(node) = min(1, sum over events of w x 0.5^(age_days / halfLifeDays)); w = base x eventWeight(event) x mappingWeight x attributeWeight; base = 0.75 x (0.5 + 0.5 x source reputation); entries under 0.0001 are dropped",
+          "updatedAt": "2026-12-19T08:00:00Z"
+        }
+      },
+      {
+        "name": "interest settings set merges event weights and half-lives",
+        "call": {
+          "op": "interests.settings.set",
+          "eventWeights": {
+            "item_viewed": 1,
+            "item_saved": 3,
+            "offer_made": 5,
+            "purchase": 8
+          },
+          "halfLifeDays": {
+            "brand": 120,
+            "category": 60
+          }
+        },
+        "exchanges": [
+          {
+            "request": {
+              "method": "PUT",
+              "path": "/api/v1/interests/settings",
+              "body": {
+                "eventWeights": {
+                  "item_viewed": 1,
+                  "item_saved": 3,
+                  "offer_made": 5,
+                  "purchase": 8
+                },
+                "halfLifeDays": {
+                  "brand": 120,
+                  "category": 60
+                }
+              }
+            },
+            "status": 200,
+            "response": {
+              "eventWeights": {
+                "item_viewed": 1,
+                "item_saved": 3,
+                "offer_made": 5,
+                "purchase": 8
+              },
+              "defaultEventWeight": 1,
+              "halfLifeDays": {
+                "brand": 120,
+                "category": 60
+              },
+              "defaultPrivateHalfLifeDays": 90,
+              "purchaseEvents": [
+                "purchase"
+              ],
+              "afterPurchase": [
+                {
+                  "node": "private/category/coats",
+                  "mode": "satisfied",
+                  "days": 30
+                }
+              ],
+              "defaultAfterPurchase": "boost",
+              "interestAttributes": [
+                {
+                  "attribute": "category"
+                },
+                {
+                  "attribute": "brand"
+                }
+              ],
+              "interestAttributesInherited": true,
+              "defaults": {
+                "baseWeight": 0.75,
+                "eventWeight": 1,
+                "privateHalfLifeDays": 90,
+                "scoreCap": 1,
+                "pruneBelow": 0.0001
+              },
+              "formula": "score(node) = min(1, sum over events of w x 0.5^(age_days / halfLifeDays)); w = base x eventWeight(event) x mappingWeight x attributeWeight; base = 0.75 x (0.5 + 0.5 x source reputation); entries under 0.0001 are dropped",
+              "updatedAt": "2026-12-19T08:00:00Z"
+            }
+          }
+        ],
+        "result": {
+          "eventWeights": {
+            "item_viewed": 1,
+            "item_saved": 3,
+            "offer_made": 5,
+            "purchase": 8
+          },
+          "defaultEventWeight": 1,
+          "halfLifeDays": {
+            "brand": 120,
+            "category": 60
+          },
+          "defaultPrivateHalfLifeDays": 90,
+          "purchaseEvents": [
+            "purchase"
+          ],
+          "afterPurchase": [
+            {
+              "node": "private/category/coats",
+              "mode": "satisfied",
+              "days": 30
+            }
+          ],
+          "defaultAfterPurchase": "boost",
+          "interestAttributes": [
+            {
+              "attribute": "category"
+            },
+            {
+              "attribute": "brand"
+            }
+          ],
+          "interestAttributesInherited": true,
+          "defaults": {
+            "baseWeight": 0.75,
+            "eventWeight": 1,
+            "privateHalfLifeDays": 90,
+            "scoreCap": 1,
+            "pruneBelow": 0.0001
+          },
+          "formula": "score(node) = min(1, sum over events of w x 0.5^(age_days / halfLifeDays)); w = base x eventWeight(event) x mappingWeight x attributeWeight; base = 0.75 x (0.5 + 0.5 x source reputation); entries under 0.0001 are dropped",
+          "updatedAt": "2026-12-19T08:00:00Z"
+        }
+      }
+    ]
+  }
+}
