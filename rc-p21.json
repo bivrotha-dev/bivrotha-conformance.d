@@ -1,6 +1,6 @@
 {
   "recommendPages": {
-    "note": "recommendPages(body) (RC-50) sends body with paging: true, then {limit, fields, cursor} (the node SDK also the subject; the browser and mobile SDKs add the subject to the first call only, so `requestsClient` is what they send) with each page's nextCursor, and yields every page until one has none. `result` is the language-neutral view: per page the item ids in order, `nextCursor` when present and each item's own `strategy` (RC-58). Node and browser are `recommendPages`, React Native `recommendationPages`.",
+    "note": "recommendPages(body) (RC-50) sends body with paging: true, then {limit, fields, cursor} (the node SDK also the subject; the browser and mobile SDKs add the subject to the first call only, so `requestsClient` is what they send) with each page's nextCursor, and yields every page until one has none. `result` is the language-neutral view: per page the item ids in order, `nextCursor` when present and each item's own `strategy` (RC-58). Node and browser are `recommendPages`, React Native `recommendationPages`. Swift, Kotlin and Flutter are `recommendationPages` too (Swift an AsyncThrowingStream, Kotlin a Sequence, Flutter a Stream).",
     "cases": [
       {
         "name": "every page is asked for with the previous cursor until nextCursor is absent",
