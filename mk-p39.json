@@ -1,0 +1,17 @@
+{
+  "profileReferral": {
+    "note": "MK-58. The referral profile section is asked for by name with include=referral; the SDK sends it as given. Each case runs one `profile` call against a fake edge that answers 200 with {}.",
+    "cases": [
+      {
+        "name": "the referral section is sent as include=referral",
+        "call": { "op": "profile", "subject": "a1", "opts": { "include": ["referral"] } },
+        "expect": { "method": "GET", "path": "/v1/profiles/a1", "query": { "include": "referral" } }
+      },
+      {
+        "name": "the referral section can be asked for with other sections",
+        "call": { "op": "profile", "subject": "a1", "opts": { "include": ["traits", "referral"] } },
+        "expect": { "method": "GET", "path": "/v1/profiles/a1", "query": { "include": "traits,referral" } }
+      }
+    ]
+  }
+}
