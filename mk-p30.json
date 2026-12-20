@@ -1,6 +1,5 @@
 {
   "catalog": {
-    "note": "Catalog changes and effects (MK-44). Ops: catalog.changes {catalog?, kind?, after?, limit?} (GET /api/v1/catalogs/changes, only the options given are sent as query parameters; the answer is returned as it came), catalog.upsert {items, catalog?, effects?} sends `effects` only when it is `profile_only` or `none`, never when it is `all` or absent, catalog.import {url, effects?, ...} posts the options as given.",
     "cases": [
       {
         "name": "changes reads the log with the options as query parameters",

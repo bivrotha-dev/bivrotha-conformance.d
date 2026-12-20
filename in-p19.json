@@ -6,7 +6,7 @@
       { "name": "an empty id is refused", "scope": "server", "id": "", "expect": { "throws": true } },
       { "name": "a 256 character id is carried", "scope": "server", "idLength": 256, "expect": { "carried": true } },
       { "name": "a 257 character id is refused", "scope": "server", "idLength": 257, "expect": { "throws": true } },
-      { "name": "an id is sent as $dedupe_id", "scope": "browser", "id": "pixel-77", "expect": { "carried": true } },
+      { "name": "an id is sent as $dedupe_id", "scope": "browser", "id": "pixel-78", "expect": { "carried": true } },
       { "name": "a 256 character id is sent", "scope": "browser", "idLength": 256, "expect": { "carried": true } },
       { "name": "a 257 character id is ignored", "scope": "browser", "idLength": 257, "expect": { "carried": false } }
     ]
